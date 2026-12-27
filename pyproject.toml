@@ -1,0 +1,22 @@
+[project]
+name = "shopsphere-ai-platform"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "praveenkumarappari", email = "praveen1812kumar@gmail.com" }
+]
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "faker>=40.83.0",
+    "numpy>=2.4.6",
+    "pandas>=3.1.2",
+    "pyarrow>=27.0.0",
+]
+
+[project.scripts]
+shopsphere-ai-platform = "shopsphere_ai_platform:main"
+
+[build-system]
+requires = ["uv_build>=0.12.24,<0.13.0"]
+build-backend = "uv_build"
