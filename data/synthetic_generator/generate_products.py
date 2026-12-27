@@ -91,7 +91,11 @@ for i in range(1, NUM_PRODUCTS + 1):
 
     brand = rng.choice(brands)
 
-    launch_date = rng.choice(date_range)
+    # Ensure an initial product catalog exists
+    if i <= 200:
+        launch_date = pd.Timestamp(START_DATE)
+    else:
+        launch_date = rng.choice(date_range)
 
     initial_stock = int(rng.integers(50, 1000))
 
