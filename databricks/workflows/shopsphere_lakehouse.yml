@@ -1,0 +1,19 @@
+resources:
+  jobs:
+    shopsphere_lakehouse_pipeline:
+      name: shopsphere_lakehouse_pipeline
+      tasks:
+        - task_key: bronze_ingestion
+          notebook_task:
+            notebook_path: /Workspace/Users/praveen1812kumar@gmail.com/shopsphere-ai-platform/01_bronze_ingestion
+            source: WORKSPACE
+        - task_key: silver_transformation
+          depends_on:
+            - task_key: bronze_ingestion
+          notebook_task:
+            notebook_path: /Workspace/Users/praveen1812kumar@gmail.com/shopsphere-ai-platform/02_silver_transformation
+            source: WORKSPACE
+      queue:
+        enabled: true
+      performance_target: PERFORMANCE_OPTIMIZED
+      parent_path: /Workspace/Users/praveen1812kumar@gmail.com
