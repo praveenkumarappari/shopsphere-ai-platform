@@ -1,0 +1,50 @@
+version: 2
+models:
+- name: dim_products
+  columns:
+  - name: product_id
+    data_tests:
+    - unique
+    - not_null
+- name: fct_payments
+  columns:
+  - name: payment_id
+    data_tests:
+    - unique
+    - not_null
+- name: fct_shipments
+  columns:
+  - name: shipment_id
+    data_tests:
+    - unique
+    - not_null
+- name: fct_inventory
+  columns:
+  - name: event_id
+    data_tests:
+    - unique
+    - not_null
+- name: fct_website_activity
+  columns:
+  - name: event_id
+    data_tests:
+    - unique
+    - not_null
+- name: fct_support
+  columns:
+  - name: ticket_id
+    data_tests:
+    - unique
+    - not_null
+- name: customer_lifetime_value
+  columns:
+  - name: customer_id
+    data_tests:
+    - unique
+    - not_null
+- name: customer_engagement
+  columns:
+  - name: customer_id
+    data_tests:
+    - unique
+    - not_null
