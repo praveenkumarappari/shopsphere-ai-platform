@@ -1,0 +1,21 @@
+version: 2
+
+sources:
+  - name: silver
+    database: shopsphere
+    schema: silver
+
+    tables:
+      - name: customers
+      - name: products
+      - name: orders
+      - name: order_items
+      - name: payments
+      - name: shipments
+      - name: inventory_events
+      - name: website_events
+      - name: support_tickets
+      - name: data_assets
+      - name: asset_dependencies
+      - name: pipeline_runs
+      - name: technical_documents
