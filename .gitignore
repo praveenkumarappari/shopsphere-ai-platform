@@ -37,3 +37,12 @@ models/artifacts/
 
 # IDE
 .vscode/
+
+# dbt generated files
+
+dbt/profiles.yml
+dbt/.user.yml
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+logs/
